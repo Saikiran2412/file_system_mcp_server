@@ -1,0 +1,1 @@
+Without a sandbox your AI could read your whole computer.

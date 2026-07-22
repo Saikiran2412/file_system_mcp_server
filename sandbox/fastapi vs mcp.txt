@@ -1,0 +1,1 @@
+FastAPI exposes endpoints for applications and browsers, while an MCP server exposes tools specifically for AI models.
